@@ -6,18 +6,18 @@ All research should be based on System 3.15, the latest available version.
 * 0E0A: Beginning of structures describing applets, up to 32 of them.
 * 34D6: Pointer [long] to last entry of file table.
 * 35DE: Pointer [long] to end of file data.
-* 48BE: Current cursor mode. Observed values include 0C, 0F, 1C.
-* 48BF: Current cursor row.
-* 48C0: Current cursor column.
-* 5C6C: Maximum cursor column.
-* 5C6D: Maximum cursor row.
+* 48BE: Current cursor mode [byte]. Observed values include 0C, 0F, 1C.
+* 48BF: Current cursor row [byte].
+* 48C0: Current cursor column [byte].
+* 5C6C: Maximum cursor column [byte].
+* 5C6D: Maximum cursor row [byte].
 * 5C6E: Y viewport origin [word].
 * 5C70: X viewport origin [word].
 * 5C72: X current pixel position [word].
 * 5C74: Y current pixel position [word].
 * 5C76: Cursor flag [byte] (1 if visible; 0 if hidden).
-* 5C90: Number of keys waiting in buffer.
-* 5D94: Some sort of tick count?
+* 5C90: Number of keys waiting in buffer [byte].
+* 5D94: Some sort of tick count [long]?
 
 ## ROM Locations
 * 410000: Beginning of system image.

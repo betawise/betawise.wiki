@@ -1,0 +1,37 @@
+# Research Information
+All research should be based on System 3.15, the latest available version.
+
+## RAM Locations
+* 0000: M68K vector table [long].
+* 0E0A: Beginning of structures describing applets, up to 32 of them.
+* 34D6: Pointer [long] to last entry of file table.
+* 35DE: Pointer [long] to end of file data.
+* 48BE: Current cursor mode. Observed values include 0C, 0F, 1C.
+* 48BF: Current cursor row.
+* 48C0: Current cursor column.
+* 5C6C: Maximum cursor column.
+* 5C6D: Maximum cursor row.
+* 5C6E: Y viewport origin [word].
+* 5C70: X viewport origin [word].
+* 5C72: X current pixel position [word].
+* 5C74: Y current pixel position [word].
+* 5C76: Cursor flag [byte] (1 if visible; 0 if hidden).
+* 5C90: Number of keys waiting in buffer.
+* 5D94: Some sort of tick count?
+
+## ROM Locations
+* 410000: Beginning of system image.
+* 410070: Initialization code.
+* 424212: Function to look up string in string table.
+* 426706: Bus error handler.
+* 426712: Address error handler.
+* 42671E: Illegal instruction handler.
+* 42672A: Division by zero handler.
+* 426768: Unimplemented instruction handler (used for syscalls).
+* 43C832: Function to validate filesystem.
+* 44AF8E: System font width [byte].
+* 44AF8F: System font height [byte].
+* 44B03E: Pointers [long] to the strings indexed by the function at 424212.
+* 44F15E: The table of addresses of system calls [long]. Instruction 0xA000
+  calls the routine whose address is at 44F15E, 0xA004 calls the routine whose
+  address is at 44F162, etc.

@@ -3,21 +3,24 @@ All research should be based on System 3.15, the latest available version.
 
 ## RAM Locations
 * 0000: M68K vector table [long].
-* 0E0A: Beginning of structures describing applets, up to 32 of them.
-* 34D6: Pointer [long] to last entry of file table.
+* 0E0A: Pointers to applets in ROM [ptr, array of 32].
+* 0E92: Application IDs [short, array of 32].
+* 34D6: Pointer to last entry of file table [ptr to 0x48 byte struct].
+* 34DA: Pointer to first entry of file table [ptr to 0x48 byte struct].
 * 35DE: Pointer [long] to end of file data.
-* 48BE: Current cursor mode [byte]. Observed values include 0C, 0F, 1C.
+* 48BE: Current cursor mode [byte]. Observed values include 0B, 0C, 0F, 1C.
 * 48BF: Current cursor row [byte].
 * 48C0: Current cursor column [byte].
 * 5C6C: Maximum cursor column [byte].
 * 5C6D: Maximum cursor row [byte].
-* 5C6E: Y viewport origin [word].
-* 5C70: X viewport origin [word].
+* 5C6E: Y viewport pixel origin [word].
+* 5C70: X viewport pixel origin [word].
 * 5C72: X current pixel position [word].
 * 5C74: Y current pixel position [word].
 * 5C76: Cursor flag [byte] (1 if visible; 0 if hidden).
 * 5C90: Number of keys waiting in buffer [byte].
-* 5D94: Some sort of tick count [long]?
+* 5D94: Some sort of tick count, milliseconds? [long]
+* 5D98: Extended tick count? [byte]
 
 ## ROM Locations
 * 410000: Beginning of system image.

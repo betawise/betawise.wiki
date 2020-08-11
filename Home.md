@@ -7,7 +7,9 @@ All research should be based on System 3.15, the latest available version.
 * 0E92: Application IDs [short, array of 32].
 * 34D6: Pointer to last entry of file table [ptr to 0x48 byte struct].
 * 34DA: Pointer to first entry of file table [ptr to 0x48 byte struct].
-* 35DE: Pointer [long] to end of file data.
+* 355E: Pointer to applet RAM areas [ptr, array of 32].
+* 35DE: Pointer to end of file data / beginning of applet data [ptr].
+* 35E2: Current applet index [long].
 * 48BE: Current cursor mode [byte]. Observed values include 0B, 0C, 0F, 1C.
 * 48BF: Current cursor row [byte].
 * 48C0: Current cursor column [byte].

@@ -1,4 +1,3 @@
-# Research Information
 All research should be based on System 3.15, the latest available version.
 
 ## RAM Locations

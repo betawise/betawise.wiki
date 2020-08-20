@@ -1,4 +1,4 @@
-# Alpaxo Software Applets (A1A0-A1FF)
+## Alpaxo Software Applets (A1A0-A1FF)
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -6,10 +6,21 @@
 | A1DE | Debugging Tool                       |
 | A1F0 | Neo Font - Terminal (8 lines)        |
 
-# tSoniq 
+## tSoniq 
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
+| 710B | Neo Font - Atto (11 lines)           |
+| 7156 | Neo Font - Bold (6 lines)            |
+| 7109 | Neo Font - Femto (9 lines)           |
+| 7162 | Neo Font - Klingon (2 line)          |
+| 7107 | Neo Font - Micro (7 lines)           |
+| 715d | Neo Font - Mirror (6 lines)          |
+| 7108 | Neo Font - Nano (8 lines)            |
+| 7123 | Neo Font - Neuropol (3 lines)        |
+| 7151 | Neo Font - Solo (1 line)             |
+| 715e | Neo Font - Tech (1 line)             |
+| 715f | Neo Font - Tech (6 lines)            |
 
 # AlphaSmart Applets (A000-A0FF)
 

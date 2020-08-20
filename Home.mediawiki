@@ -1,0 +1,5 @@
+Welcome to the betawise wiki! The eventual goal is to make this the definitive reference for development targeting the AlphaSmart Neo.
+
+* [[Applet ID Registry]]
+* [[Research Information]]
+

@@ -1,28 +1,22 @@
-## Alpaxo Software Applets (A1A0-A1FF)
+To register your applet, open a [pull request](https://github.com/isotherm/betawise/pulls) and include a link to your applet code.
+
+## 7100-717F: tSoniq NeoFontEditor Fonts
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
-| A1BA | EhBASIC                              |
-| A1DE | Debugging Tool                       |
-| A1F0 | Neo Font - Terminal (8 lines)        |
-
-## tSoniq 
-
-|  ID  | Application Name                     |
-|------|:-------------------------------------|
-| 710B | Neo Font - Atto (11 lines)           |
-| 7156 | Neo Font - Bold (6 lines)            |
-| 7109 | Neo Font - Femto (9 lines)           |
-| 7162 | Neo Font - Klingon (2 line)          |
 | 7107 | Neo Font - Micro (7 lines)           |
-| 715d | Neo Font - Mirror (6 lines)          |
 | 7108 | Neo Font - Nano (8 lines)            |
+| 7109 | Neo Font - Femto (9 lines)           |
+| 710B | Neo Font - Atto (11 lines)           |
 | 7123 | Neo Font - Neuropol (3 lines)        |
 | 7151 | Neo Font - Solo (1 line)             |
+| 7156 | Neo Font - Bold (6 lines)            |
+| 715d | Neo Font - Mirror (6 lines)          |
 | 715e | Neo Font - Tech (1 line)             |
 | 715f | Neo Font - Tech (6 lines)            |
+| 7162 | Neo Font - Klingon (2 line)          |
 
-# AlphaSmart Applets (A000-A0FF)
+# A000-A0FF: AlphaSmart Neo Applets
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -43,7 +37,15 @@
 | A027 | Text2Speech Updater                  |
 | A02A | MathFacts in a Flash (offline)       |
 
-# AlphaSmart Fonts (AF00-AFFF)
+## A1A0-A1FF: Alpaxo Software BetaWise Applets
+
+|  ID  | Application Name                     |
+|------|:-------------------------------------|
+| A1BA | EhBASIC                              |
+| A1DE | Debugging Tool                       |
+| A1F0 | Neo Font - Terminal (8 lines)        |
+
+## AF00-AFFF: AlphaSmart Neo Fonts
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|

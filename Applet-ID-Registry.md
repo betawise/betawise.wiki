@@ -25,9 +25,14 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | A002 | Calculator                           |
 | A004 | KeyWords                             |
 | A004 | KeyWords Wireless                    |
+| A005 | SpellCheck Large USA                 |
+| A005 | SpellCheck Small USA                 |
+| A005 | SpellCheck Spanish                   |
 | A006 | Beamer                               |
 | A007 | Control Panel                        |
 | A010 | StyleWriter Font                     |
+| A017 | Thesaurus Large USA                  |
+| A017 | Thesaurus Small USA                  |
 | A017 | Thesaurus Spanish to English         |
 | A01E | Responder                            |
 | A01F | Accelerated Reader                   |

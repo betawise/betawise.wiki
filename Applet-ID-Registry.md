@@ -1,6 +1,6 @@
 To register your applet, open a [pull request](https://github.com/isotherm/betawise/pulls) and include a link to your applet code.
 
-## 7100-717F: tSoniq NeoFontEditor Fonts
+### 7100-717F: tSoniq NeoFontEditor Fonts
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -16,7 +16,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | 715f | Neo Font - Tech (6 lines)            |
 | 7162 | Neo Font - Klingon (2 line)          |
 
-# A000-A0FF: AlphaSmart Neo Applets
+### A000-A0FF: AlphaSmart Neo Applets
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -42,7 +42,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | A027 | Text2Speech Updater                  |
 | A02A | MathFacts in a Flash (offline)       |
 
-## A1A0-A1FF: Alpaxo Software BetaWise Applets
+### A1A0-A1FF: Alpaxo Software BetaWise Applets
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -50,7 +50,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | A1DE | Debugging Tool                       |
 | A1F0 | Neo Font - Terminal (8 lines)        |
 
-## AF00-AFFF: AlphaSmart Neo Fonts
+### AF00-AFFF: AlphaSmart Neo Fonts
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|

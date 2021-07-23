@@ -46,6 +46,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
+| A1A0 | Hello World                          |
 | A1BA | EhBASIC                              |
 | A1DE | Debugging Tool                       |
 | A1F0 | Neo Font - Terminal (8 lines)        |

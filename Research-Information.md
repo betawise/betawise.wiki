@@ -4,6 +4,7 @@ All research should be based on System 3.15, the latest available version.
 * 0000: M68K vector table [long].
 * 0E0A: Pointers to applets in ROM [ptr, array of 32].
 * 0E92: Application IDs [short, array of 32].
+* 0ED2: Application flags [long, array of 32].
 * 34D6: Pointer to last entry of file table [ptr to 0x48 byte struct].
 * 34DA: Pointer to first entry of file table [ptr to 0x48 byte struct].
 * 355E: Pointer to applet RAM areas [ptr, array of 32].

@@ -42,5 +42,6 @@ All research should be based on System 3.15, the latest available version.
   address is at 44F162, etc.
 
 ## Reset information
-* Hold `Backspace` `Right Shift` while turning on. Password is `tommy`.
-* Hold `,` `.` `/` `Right Shift` while turning on. Password is `ernie`.
+* Reset memory: Hold `Backspace` `Right Shift` while turning on. Password is `tommy`.
+* Enter small ROM: Hold `,` `.` `/` `Right Shift` while turning on. Password is `ernie`.
+* Enter updater mode: Hold `Tab` `Left Shift` while turning on.

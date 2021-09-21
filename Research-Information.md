@@ -40,3 +40,7 @@ All research should be based on System 3.15, the latest available version.
 * 44F15E: The table of addresses of system calls [long]. Instruction 0xA000
   calls the routine whose address is at 44F15E, 0xA004 calls the routine whose
   address is at 44F162, etc.
+
+## Reset information
+* Hold `Backspace` `Right Shift` while turning on. Password is `tommy`.
+* Hold `,` `.` `/` `Right Shift` while turning on. Password is `ernie`.

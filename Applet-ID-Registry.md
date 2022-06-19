@@ -21,7 +21,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
 | 9000 | CoWriter MainDictionary              |
-| 9000 | CoWriter Topics                      |
+| 9001 | CoWriter Topics                      |
 
 ### A000-A0FF: AlphaSmart Applets
 

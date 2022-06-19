@@ -16,6 +16,13 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | 715f | Neo Font - Tech (6 lines)            |
 | 7162 | Neo Font - Klingon (2 line)          |
 
+### 9000-90FF: Commercial Libraries
+
+|  ID  | Application Name                     |
+|------|:-------------------------------------|
+| 9000 | CoWriter MainDictionary              |
+| 9000 | CoWriter Topics                      |
+
 ### A000-A0FF: AlphaSmart Applets
 
 |  ID  | Application Name                     |
@@ -47,6 +54,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
 | A100 | Inspiration Outliner                 |
+| A101 | CoWriter                             |
 
 ### A1A0-A1FF: BetaWise Applets
 

@@ -42,6 +42,12 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | A027 | Text2Speech Updater                  |
 | A02A | MathFacts in a Flash (offline)       |
 
+### A100-A199: Commercial Applets
+
+|  ID  | Application Name                     |
+|------|:-------------------------------------|
+| A100 | Inspiration Outliner                 |
+
 ### A1A0-A1FF: BetaWise Applets
 
 |  ID  | Application Name                     |

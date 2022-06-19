@@ -16,7 +16,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | 715f | Neo Font - Tech (6 lines)            |
 | 7162 | Neo Font - Klingon (2 line)          |
 
-### 9000-90FF: Commercial Libraries
+### 9000-909F: Commercial Libraries
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
@@ -49,7 +49,7 @@ To register your applet, open a [pull request](https://github.com/isotherm/betaw
 | A027 | Text2Speech Updater                  |
 | A02A | MathFacts in a Flash (offline)       |
 
-### A100-A199: Commercial Applets
+### A100-A19F: Commercial Applets
 
 |  ID  | Application Name                     |
 |------|:-------------------------------------|
